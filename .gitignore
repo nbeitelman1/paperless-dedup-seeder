@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+ledger.csv
+unique/
+*.log
+.DS_Store
